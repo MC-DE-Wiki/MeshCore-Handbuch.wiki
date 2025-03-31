@@ -1,0 +1,12 @@
+# MeshCore-Handbuch
+Sammlung von Übersetzungen und Ergänzungen für die MeshCore Offline- und Off-Grid-Messaging-Plattform.
+
+- [MeshCore-FAQ](https://github.com/memo-567/MeshCore-Handbuch/wiki/MeshCore%E2%80%90FAQ)
+- [Air‐Time und Duty Cycle](https://github.com/memo-567/MeshCore-Handbuch/wiki/Air%E2%80%90Time-und--Duty-Cycle)
+- [ESP32 OTA‐Updates](https://github.com/memo-567/MeshCore-Handbuch/wiki/ESP32-OTA%E2%80%90Updates)
+- [Repeater‐ und Room‐Server‐CLI‐Referenz](https://github.com/memo-567/MeshCore-Handbuch/wiki/Repeater%E2%80%90-und-Room%E2%80%90Server%E2%80%90CLI%E2%80%90Referenz)
+
+
+***
+
+### Hinweis: Dieses Wiki wurde nach bestem Wissen erstellt, erhebt aber nicht den Anspruch auf Vollständigkeit und Richtigkeit der Angaben und dient lediglich als Hilfestellung.
