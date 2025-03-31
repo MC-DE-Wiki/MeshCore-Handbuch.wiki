@@ -313,7 +313,9 @@ Du kannst die Firmware von Repeatern und Raumservern über eine Bluetooth-Verbin
 
 **iOS fährt hier fort:**
 5. Nach erfolgreicher Verbindung wird ein „DFU“-Symbol angezeigt. ![Eingefügtes Bild 20250309173039](https://github.com/user-attachments/assets/af7a9f78-8739-4946-b734-02bade9c8e71)
-erscheint oben rechts in der App![Eingefügtes Bild 20250309171919](https://github.com/user-attachments/assets/08007ec8-4924-49c1-989f-ca2611e78793)
+erscheint oben rechts in der App
+
+![Eingefügtes Bild 20250309171919](https://github.com/user-attachments/assets/08007ec8-4924-49c1-989f-ca2611e78793)
 
 6. Scrolle nach unten, um die PRN-Nummer(n) zu ändern:
 
