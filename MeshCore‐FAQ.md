@@ -248,6 +248,13 @@ Ein niedrigerer Spreizfaktor erschwert dem Gateway den Empfang einer Übertragun
 
 Es ist also ein Balanceakt zwischen Übertragungsgeschwindigkeit und Störfestigkeit.
 
+### F: Leiten die MeshCore-Clients Nachrichten weiter?
+
+**A:** Nein, MeshCore-Clients leiten keine Nachrichten weiter. Dies ist der Kern des Messaging-orientierten MeshCore-Designs. Dadurch wird verhindert, dass Geräte das Netz überlasten und endlose Kollisionen verursachen, sodass gesendete Nachrichten nicht empfangen werden.
+
+Bei MeshCore leiten nur Repeater und Raumserver mit der Einstellung „Repeat on“ die Nachrichten weiter.
+ 
+
 ### F: Was passiert, wenn ein Knoten eine Route über einen mobilen Repeater lernt und dieser nicht mehr erreichbar ist?
 
 **A:** Wenn du einen Knoten bisher über einen Repeater erreicht hast und dieser nicht mehr erreichbar ist, sendet der Client die Nachricht über den bestehenden (aber nun unterbrochenen) bekannten Pfad. Die Nachricht schlägt nach drei Versuchen fehl, und die App setzt den Pfad zurück und sendet die Nachricht beim letzten Versuch standardmäßig als Flood. Diese Funktion kann in den Einstellungen deaktiviert werden. Ist das Ziel direkt oder über einen anderen Repeater erreichbar, wird der neue Pfad verwendet. Alternativannst du den Pfad manuell festlegen, wenn du einen bestimmten Repeater kennst, der zum Erreichen des Ziels verwendet werden soll.
