@@ -16,5 +16,5 @@ Wenn alles gut geht, startet der Knoten neu, und du solltest eine entsprechende 
 
 ![428592610-1a2d2377-6459-4a40-9bd9-60a872226e70](https://github.com/user-attachments/assets/729cf654-d0b0-40c8-a533-3426d852982a)
 
-<sub>Quelle: https://buymeacoffee.com/ripplebiz/meshcore-update-5</sub>
+[Quelle](https://buymeacoffee.com/ripplebiz/meshcore-update-5)
 
