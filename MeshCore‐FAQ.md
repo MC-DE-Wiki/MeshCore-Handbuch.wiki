@@ -334,6 +334,81 @@ Dies könnte sich in Zukunft ändern, wenn MeshCore eine Client-Firmware mit Rep
 - Um einen Repeater oder Raumserver zur Karte hinzuzufügen, tippe auf die drei Punkte neben dem gewünschten Repeater oder Raumserver und anschließend auf „Teilen (In die Zwischenablage)“.
 - Rufe die [MeshCore Map-Website]([url](https://meshcore.co.uk/map.html)) auf, tippe auf das Pluszeichen unten rechts und füge den meshcore://...-Blob ein. Tippe anschließend auf „Knoten hinzufügen“.
 
+### F: Kann ich ein MeshCore-Device mit einem Raspberry Pi aktualisieren?
+**A:** Ja.
+
+Du musst Picocom auf dem Pi installieren.
+
+`sudo apt install picocom`
+
+Führe dann die folgenden Befehle aus, um den Repeater einzurichten.
+
+```
+
+picocom -b 115200 /dev/ttyUSB0 --imap lfcrlf
+
+set name your_repeater_name
+time epoch_time
+password your_unique_password
+set advert.interval 240
+advert
+
+```
+Hinweis: Bei Verwendung eines RAK ist der Pfad höchstwahrscheinlich /dev/ttyACM0
+
+Epochenzeiten findest du auf https://www.epochconverter.com/
+
+Du kannst den Repeater auch mit esptool flashen. Dazu musst du esptool mit dem folgenden Befehl installieren:
+
+`pip install esptool --break-system-packages`
+ 
+Um die Firmware dann auf Heltec zu flashen, nutze das  .bin File from https://flasher.meshcore.co.uk/ (Link zum Herunterladen aller Firmware)
+ 
+Für den Heltec:
+`esptool.py -p /dev/ttyUSB0 --chip esp32-s3 write_flash 0x00000 firmware.bin`
+
+Wenn du eine Visual Studio Code Build-Bin-Datei flashst, flashe mit dem folgenden Offset:
+`esptool.py -p /dev/ttyUSB0 --chip esp32-s3 write_flash 0x10000 firmware.bin`
+
+Für den Pi
+Lade die Zip-Datei von der Online-Flasher-Website herunter und verwende den folgenden Befehl:
+
+Hinweis: Erfordert den Befehl adafruit-nrfutil, der wie folgt installiert werden kann.
+ 
+`pip install adafruit-nrfutil --break-system-packages`
+
+
+```
+adafruit-nrfutil --verbose dfu serial --package t1000_e_bootloader-0.9.1-5-g488711a_s140_7.3.0.zip -p /dev/ttyACM0 -b 115200 --singlebank --touch 1200
+
+```
+[Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1342120825251299388)
+ 
+### F: Gibt es Projekte, die auf MeshCore basieren?
+ 
+**A:** Ja. Siehe Folgendes:
+ 
+#### meshcoremqtt
+ 
+Ein Python-basiertes Skript zum Senden von Meshor-Debug- und Paketerfassungsdaten zur Analyse an MQTT
+https://github.com/Andrew-a-g/meshcoretomqtt
+
+#### MeshCore für Home Assistant
+Eine benutzerdefinierte Home Assistant-Integration für MeshCore-Mesh-Funkknoten. Sie ermöglicht die Überwachung und Steuerung von MeshCore-Knoten über USB-, BLE- oder TCP-Verbindungen.
+https://github.com/awolden/meshcore-ha
+ 
+#### Python MeshCore
+Bindings für den Zugriff auf Ihre MeshCore-Begleitfunkknoten in Python. 
+https://github.com/fdlamotte/meshcore_py
+
+#### meshcore-cli  
+CLI-Schnittstelle zum MeshCore-Begleitradio über BLE, TCP oder seriell. Verwendet Pyton MeshCore (siehe oben).
+https://github.com/fdlamotte/meshcore-cli
+ 
+#### meshcore.js
+Eine Javascript-Bibliothek zur Interaktion mit einem MeshCore-Gerät, auf dem die Companion-Radio-Firmware läuft
+https://github.com/liamcottle/meshcore.js
+
 ---
 
 ## Fehlerbehebung
