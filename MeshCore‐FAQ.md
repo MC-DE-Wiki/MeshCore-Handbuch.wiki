@@ -318,6 +318,16 @@ Javascript: https://github.com/liamcottle/meshcore.js
 ### F: Unterstützt MeshCore ATAK?
 **A:** ATAK ist derzeit nicht in MeshCores Roadmap enthalten.
 
+Meshcore wäre für ATAK nicht optimal geeignet, da MeshCore-Clients keine Repeater-Funktion haben und für ATAK ein Repeater-Netzwerk benötigt wird.
+
+Es gibt keinen stabilen Pfad, da alle Clients ständig zwischen Repeatern wechseln.
+
+MeshCore-Clients müssten ihren Pfad ständig neu konfigurieren und den Datenverkehr im Netzwerk überfluten, was zu zahlreichen Kollisionen mit einem so gesprächigen System wie ATAK führen könnte.
+
+Dies könnte sich in Zukunft ändern, wenn MeshCore eine Client-Firmware mit Repeatern entwickelt.
+
+[Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1354780032140054659)
+
 ### F: Wie füge ich einen Knoten zur [MeshCore-Karte]([url](https://meshcore.co.uk/map.html)) hinzu?
 **A:** Verbinde dich über die Smartphone-App mit einem BLE-Begleitfunkgerät.
 - Um das mit deinem Smartphone verbundene BLE-Begleitfunkgerät zur Karte hinzuzufügen, tippe auf das Werbesymbol und anschließend auf „Anzeigen (In die Zwischenablage)“.
