@@ -400,6 +400,7 @@ Für den Heltec:
 `esptool.py -p /dev/ttyUSB0 --chip esp32-s3 write_flash 0x00000 firmware.bin`
 
 Wenn du eine Visual Studio Code Build-Bin-Datei flashst, flashe mit dem folgenden Offset:
+
 `esptool.py -p /dev/ttyUSB0 --chip esp32-s3 write_flash 0x10000 firmware.bin`
 
 Für den Pi
@@ -409,10 +410,8 @@ Hinweis: Erfordert den Befehl adafruit-nrfutil, der wie folgt installiert werden
  
 `pip install adafruit-nrfutil --break-system-packages`
 
-
 ```
 adafruit-nrfutil --verbose dfu serial --package t1000_e_bootloader-0.9.1-5-g488711a_s140_7.3.0.zip -p /dev/ttyACM0 -b 115200 --singlebank --touch 1200
-
 ```
 [Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1342120825251299388)
  
