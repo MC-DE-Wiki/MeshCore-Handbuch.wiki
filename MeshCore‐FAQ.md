@@ -261,6 +261,34 @@ Bei MeshCore leiten nur Repeater und Raumserver mit der Einstellung „Repeat on
 
 Wenn Benutzer häufig unterwegs sind und die Pfade unterbrochen werden, sehen sie lediglich, dass der Telefonclient erneut versucht, den Pfad wiederherzustellen, und greifen auf Flood zurück, um den Pfad wiederherzustellen.
 
+### F: Wie findet ein Knoten einen Pfad zu seinem Ziel und verwendet ihn dann, um in Zukunft Nachrichten zu senden, anstatt jede gesendete Nachricht wie Meshtastic zu "flooden"?
+
+Routen werden in der Kontaktliste des Absenders gespeichert. Wenn du eine Nachricht zum ersten Mal sendest, erreicht diese Ihr Ziel zunächst per Flood-Routing. Sobald dein Zielknoten die Nachricht empfängt, sendet er einen Zustellbericht mit allen Repeatern, die die ursprüngliche Nachricht durchlaufen hat, an den Absender zurück. Dieser Zustellbericht wird per Flood-Routing an dich, dem Absender, zurückgesendet und dient als Grundlage für zukünftige direkte Pfade. Beim Senden der nächsten Nachricht wird der Pfad in das Paket eingebettet und von Repeatern ausgewertet. Stimmen Hop und Adresse des Repeaters überein, wird die Nachricht erneut gesendet, andernfalls nicht, wodurch die Auslastung minimiert wird. 
+
+[Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1351279141630119996)
+ 
+### F: Senden öffentliche Kanäle immer im Flood-Modus? Senden private Kanäle immer im Flood-Modus?
+ 
+**A:** Ja, Gruppenkanäle verlaufen von A nach B, es gibt also keinen definierten Pfad. Sie müssen fluten. Repeater können jedoch den Flood-Verkehr bis zu einem bestimmten Hop-Limit mit dem CLI-Befehl „set flood.max“ unterbinden. Repeater-Administratoren können die Regeln ihrer Repeater festlegen.
+ 
+[Quelle](https://discord.com/channels/1343693475589263471/1343693475589263474/1350023009527664672)
+ 
+### F: Wie lautet der öffentliche Schlüssel für den standardmäßigen öffentlichen Kanal?
+ 
+**A:** Der Schlüssel der Smartphone-App ist im Hexadezimalformat:
+ 
+` 8b3387e9c5cdea6ac9e5edbaa115cd72`
+ 
+T-Deck verwendet den gleichen Schlüssel, aber in Base64
+ 
+`izOH6cXN6mrJ5e26oRXNcg==`
+ 
+Das dritte Zeichen ist der Großbuchstabe „O“, nicht die Null „0“.
+ 
+
+[Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1354194409213792388)
+
+
 ### F: Ist MeshCore Open Source?
 **A:** Der Großteil der Firmware ist kostenlos verfügbar. Bis auf die T-Deck-Firmware und Liams native mobile Apps ist alles Open Source.
 - Firmware-Repository: <https://github.com/ripplebiz/MeshCore>
