@@ -16,7 +16,7 @@ Autor: https://github.com/LitBomb
 * Die plattformübergreifende mobile App von [Liam Cottle](https://liamcottle.net) für Android/iOS/PC usw. kann kostenlos heruntergeladen und genutzt werden.
 * Die T-Deck-Firmware wurde von Scott von Ripple Radios, dem Entwickler von MeshCore, entwickelt und kann ebenfalls kostenlos auf deine Geräte geflasht und genutzt werden.
 
-Einige erweiterte, aber optionale Funktionen sind auf T-Deck verfügbar, wenn du dein Gerät für einen Entsperrschlüssel registrierst. Auf den MeshCore-Smartphone-Clients für Android und iOS/iPadOS kannst du die Wartezeit für die Fernverwaltung von Repeatern und Raumservern über Funk abschalten.
+Einige erweiterte, aber optionale Funktionen sind auf dem T-Deck verfügbar, wenn du dein Gerät für einen Entsperrschlüssel registrierst. Auf den MeshCore-Smartphone-Clients für Android und iOS/iPadOS kannst du die Wartezeit für die Fernverwaltung von Repeatern und Raumservern über Funk abschalten.
 
 Diese Funktionen sind völlig optional und für das grundlegende Messaging-Erlebnis nicht erforderlich. Diese Funktionen sind wie tolle Bonusfunktionen. Um die Entwickler bei der Weiterentwicklung dieser fantastischen Funktionen zu unterstützen, erheben sie möglicherweise eine geringe Gebühr für einen Freischaltcode zur Nutzung der erweiterten Funktionen.
 
@@ -180,8 +180,8 @@ Du kanst den Breiten- und Längengrad von Google Maps abrufen, indem du mit der 
 ### F: Welche SD-Kartengröße unterstützt das T-Deck?
 **A:** Nutzer hatten keine Probleme mit 16-GB- oder 32-GB-SD-Karten. Formatiere die SD-Karte im **FAT32**-Format.
 
-### F: Wie erhalte ich Karten auf T-Deck?
-**A:** Du benötigst Kartenkacheln. Hier kannst du vorab heruntergeladene Kartenkacheln herunterladen (eine gute Möglichkeit, die Entwicklung zu unterstützen):
+### F: Wie erhalte ich Karten auf dem T-Deck?
+**A:** Du benötigst Kartenkacheln (Tiles). Hier kannst du vorab heruntergeladene Kartenkacheln herunterladen (eine gute Möglichkeit, die Entwicklung zu unterstützen):
 - <https://buymeacoffee.com/ripplebiz/e/342543> (Europa)
 - <https://buymeacoffee.com/ripplebiz/e/342542> (USA)
 
