@@ -133,3 +133,5 @@ Zeigt die Geräteversion und das Firmware-Erstellungsdatum an.
 clock sync
 ```
 Synchronisiert die Uhr des Geräts mit der Uhr des T-Decks.
+
+[Quelle](https://github.com/ripplebiz/MeshCore/wiki/Repeater-&-Room-Server-CLI-Reference)
