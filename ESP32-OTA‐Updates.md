@@ -1,6 +1,6 @@
 ### ESP32 OTA-Updates
 
-Die Repeater- und Room-Server-Versionen ab v1.4.1 bieten die Möglichkeit, die Firmware OTA  (over the air) zu aktualisieren. Melde dich einfach bei deinem Repeater oder Room-Server an und gebe in der Befehlszeilenschnittstelle „_start ota_“ ein. Daraufhin erhältst du eine URL, mit der du deinen Webbrowser verbinden kannst:
+Die Repeater- und Room-Server-Versionen ab v1.4.1 bieten die Möglichkeit, die Firmware OTA  (over the air) zu aktualisieren. [Melde dich einfach bei deinem Repeater oder Room-Server an](https://github.com/MC-DE-Wiki/MeshCore-Handbuch/wiki/MeshCore%E2%80%90FAQ#repeater) und gebe in der Befehlszeilenschnittstelle „_start ota_“ ein. Daraufhin erhältst du eine URL, mit der du deinen Webbrowser verbinden kannst:
 
 ![428592531-2a8b474c-2d5e-4848-ac1c-0e0cd51d7155](https://github.com/user-attachments/assets/faa9ae39-9d95-4cbb-8b02-718250b5add6)
 
