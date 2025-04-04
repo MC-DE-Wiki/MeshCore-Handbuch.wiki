@@ -103,7 +103,11 @@ Die T-Deck-Firmware kann kostenlos heruntergeladen werden, und die meisten Funkt
 
 In Großbritannien und der EU ist die Nutzung der 250-kHz-Bandbreite auf 867,5 MHz nicht gestattet und es ist nur ein Arbeitszyklus von 2,5 % für Clients zulässig. 869,525 MHz ermöglicht eine Sendezeit von 10 %, eine Bandbreite von 250 kHz und eine höhere EIRP (Electronical Reach Rate), wodurch MeshCore-Knoten häufiger und mit mehr Leistung senden können. Deshalb wurde diese Frequenz für Großbritannien und die EU gewählt. Aus diesem Grund nutzt auch Meshtastic diese Frequenz. 
 
-[Quelle]([https://](https://discord.com/channels/826570251612323860/1330643963501351004/1356540643853209641))
+Empfehlung der Entwickler für Netze bis zu 40 Teilnehmern: 
+Frequenz: `869,525 MHz, Bandbreite 250 kHz, Spreizfaktor 11, Coding Rate 5`. Bei Netzen über 40 Teilnehmer sollte der Spreizfaktor auf 10 heruntergesetzt werden.
+
+
+[Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1356540643853209641)
  
 – Australien und Neuseeland nutzen **915,8 MHz**
 – Großbritannien und die EU nutzen **869,525 MHz**
