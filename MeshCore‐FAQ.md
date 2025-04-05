@@ -507,8 +507,8 @@ erscheint oben rechts in der App
 
 ![Bild eingefügt 20250309190342](https://github.com/user-attachments/assets/a60e25d0-33b8-46cf-af90-20a7d8ac2adb)
 
-**Die Android-Anleitung wird unten fortgesetzt:**
-1. Tippe oben links in der nRF Connect App auf Android auf das 3-Balken-Hamburger-Menü, dann auf „Einstellungen“ und dann auf „nRF5 DFU-Optionen“.
+**Die Android-Anleitung wird hier fortgesetzt:**
+1. Tippe oben links in der **nRF Connect App** (Version 4.24.3 von der [Nordic Semiconductor GitHub Seite](https://github.com/NordicSemiconductor/Android-nRF-Connect/releases/tag/v4.24.3)) auf das 3-Balken-Hamburger-Menü, dann auf „Einstellungen“ und dann auf „nRF5 DFU-Optionen“.
 
 ![Android nRF Hamburger](https://github.com/user-attachments/assets/ea6dfeef-9367-4830-bd70-1441d517c706)
 
