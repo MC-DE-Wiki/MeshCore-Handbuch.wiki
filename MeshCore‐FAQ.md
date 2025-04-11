@@ -473,18 +473,18 @@ Du kannst die Epoch-Zeit unter <https://www.epochconverter.com/> abrufen und dam
 
 ---
 ## Weitere Fragen:
-### F: Wie aktualisiere ich die Firmware von Repeater und Raumserver drahtlos?
+### F: Wie aktualisiere ich die Firmware von Repeater und Room-Server drahtlos?
 
 **A:** ONur nRF-basierte RAK4631- und Heltec T114-OTA-Firmware-Updates werden mit der nRF-Smartphone-App verifiziert. Lilygo T-Echo funktioniert derzeit nicht.
-Du kannst die Firmware von Repeatern und Raumservern über eine Bluetooth-Verbindung zwischen deinem Smartphone und deinem LoRa-Radio mithilfe der nRF-App aktualisieren.
+Du kannst die Firmware der Repeater und Room-Server über eine Bluetooth-Verbindung zwischen deinem Smartphone und deinem LoRa-Radio mithilfe der nRF-App aktualisieren.
 
 1. Lade die ZIP-Datei für den jeweiligen Knoten vom Web-Flasher auf dein Smartphone herunter.
-2. Melde dich im Telefon-Client als Administrator am Repeater an (Standardkennwort: „password“), um den Befehl „start ota“ an den Repeater oder Raumserver zu senden und das Gerät in den OTA-DFU-Modus zu versetzen.
+2. Melde dich im Telefon-Client als Administrator am Repeater an (Standardkennwort: „password“), um den Befehl „start ota“ an den Repeater oder Room-Server zu senden und das Gerät in den OTA-DFU-Modus zu versetzen.
 
 ![image](https://github.com/user-attachments/assets/889bb81b-7214-4a1c-955a-396b5a05d8ad)
 1. „start ota“ kann über die USB-Seriell-Konsole auf der Web-Flasher-Seite oder über ein T-Deck gestartet werden.
 4. Lade die nRF-App auf deinem Smartphone herunter, starte sie und suchen nach Bluetooth-Geräten.
-5. Verbinde dich mit dem zu aktualisierenden Repeater/Raumserverknoten.
+5. Verbinde dich mit dem zu aktualisierenden Repeater / Room-Serverknoten.
 1. Die nRF-App ist sowohl für Android als auch für iOS verfügbar.
 
 **Android fährt nach dem iOS-Abschnitt fort:**
