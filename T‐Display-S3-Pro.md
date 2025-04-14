@@ -21,7 +21,7 @@ Als Erstes lege deinen Anzeigenamen fest. Navigiere in das Menü „_Identität_
 
 Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrekt einzustellen. Schalte es entweder mit dem Schalter aus oder drücke die Reset-Taste (auf der Unterseite). Nach dem Neustart sollte der Bildschirm „_Uhrsynchronisierung_“ angezeigt werden:
 
-**HINWEIS**: Das T-Display verfügt leider nicht über ein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die Epochenzeit entweder manuell eingeben oder ein GPS-Modul anschließen.
+**HINWEIS**: Das T-Display verfügt leider nicht über ein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die [Epochenzeit](https://www.epochconverter.com/) entweder manuell eingeben oder ein GPS-Modul anschließen.
 
 ### GPS anschließen
 
