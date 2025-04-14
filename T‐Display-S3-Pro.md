@@ -1,0 +1,40 @@
+## T-Display S3 Pro MeshCore Anleitung
+
+Mit der **ESP-NOW-Edition** der Firmware für das [T-Display S3 Pro](https://www.lilygo.cc/products/t-display-s3-pro?bg_ref=cq3pUU7cD3) lässt sich ein Standardgerät in einen **MeshCore-Pager** verwandeln, der nur das **WLAN-Funkmodul** nutzt, um ein Mesh zu bilden. HINWEIS: Du kannst die Firmware auch mit einem MeshCore **ESP-NOW Bridge-Knoten** (demnächst verfügbar) verwenden, um die Reichweite auf ein größeres LoRa-Mesh zu erweitern.
+
+### Firmware flashen
+
+Als Erstes musst du die Firmware flashen. Lade die Firmware [hier](https://buymeacoffee.com/ripplebiz/e/397095) herunter und folge anschließend [dieser Anleitung](https://github.com/MC-DE-Wiki/MeshCore-Handbuch/wiki/Firmware%E2%80%90Bin%E2%80%90Datei-auf-ESP32-flashen) zum Flashen auf das Gerät. (Du kannst jede beliebige ESP32-Flashing-Methode verwenden, dies ist jedoch eine der einfacheren Möglichkeiten.) Es gibt zwei Firmware-Bin-Dateien:
+
+- Flashe bei neuen Geräten die -merged.bin auf den Offset 0. -ODER-
+- Um von der vorherigen Version zu aktualisieren (derzeit nicht möglich), flashe die andere .bin auf den Offset (hex) 10000.
+
+### Ersteinrichtung
+
+Du solltest den Ripple-Startbildschirm und anschließend einige Hilfebildschirme sehen, die die 4-Wege-Tipp-Navigation für die Benutzeroberfläche erläutern. (Tippe in die vier verschiedenen Quadranten des Bildschirms, um vorwärts, rückwärts, aufwärts und abwärts zu navigieren.) Tippe auf den orangefarbenen Kreis auf dem Display, um die Eingabetaste zu drücken.
+
+Du wirst zunächst aufgefordert, das erste Netzwerkprofil zu erstellen, wie bei der T-Deck-Firmware. Diese spezielle ESP-NOW-Version unterstützt nur MeshCore über ESP-NOW. Du musst also nur einen Namen für das Profil eingeben (standardmäßig „ESPNOW“).
+
+Navigiere vom Startbildschirm aus in das Netzwerkprofilmenü (wähle das oberste Element aus und navigiere dann nach rechts). Du solltest folgende Menüpunkte sehen:
+
+Als Erstes lege deinen Anzeigenamen fest. Navigiere in das Menü „_Identität_“, gebe einen Namen ein und drücke die Eingabetaste. Ein neuer öffentlicher Schlüssel wird automatisch für dieses Profil generiert.
+
+Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrekt einzustellen. Schalte es entweder mit dem Schalter aus oder drücke die Reset-Taste (auf der Unterseite). Nach dem Neustart sollte der Bildschirm „_Uhrsynchronisierung_“ angezeigt werden:
+
+**HINWEIS**: Das T-Display verfügt leider nicht über ein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die Epochenzeit entweder manuell eingeben oder ein GPS-Modul anschließen.
+
+### GPS anschließen
+
+Der serielle Port ist mit einem Quiic-Stecker (in der Nähe des Netzschalters) gut sichtbar:
+
+(Die Pin-Belegung auf der T-Display-Seite sollte lauten: TX, RX, 3,3 V, GND)
+
+### Kontakte erkennen
+
+Die restliche Benutzeroberfläche ist identisch mit der des T-Decks. Normalerweise öffnen Sie den Bildschirm „Erkennen“, um andere Geräte zu erkennen, und wählen dann im Knotendetailbildschirm das Menü „Zur Startseite hinzufügen“ aus. Sobald Kontakte auf deinem Startbildschirm angezeigt werden, kannst du einfach zu den verschiedenen Konversationsbildschirmen navigieren.
+
+### Zusammenfassung
+
+Bedauerlicherweise scheint das T-Display keine Möglichkeit zu bieten, über eingehende Nachrichten zu informieren (es gibt weder einen Ton noch blinkende LEDs). Der Bildschirm sollte jedoch eine Nachrichtenvorschau anzeigen.
+
+Es handelt sich also nicht um ein perfektes Gerät, aber es könnte im Haus oder auf dem Grundstück sehr nützlich sein, insbesondere in Kombination mit einem ESP-NOW <-> LoRa Bridge-Knoten (demnächst verfügbar).
