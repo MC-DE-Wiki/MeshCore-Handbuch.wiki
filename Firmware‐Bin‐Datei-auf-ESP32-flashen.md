@@ -12,6 +12,6 @@ Wenn du dein ESP32-Board per USB anschließt und oben rechts auf „Verbinden“
 
 Die Hauptpartition „Anwendung“ befindet sich am Offset 0x10000. Gebe diesen Wert im oberen Menü ein, klicke auf „Datei auswählen“ und wähle die .bin-Datei auf deinem lokalen Dateisystem aus. Klicke anschließend auf „Programm“, um den Upload zu starten. 
 
-Warte, bis der Fortschrittsbalken angezeigt wird. Wenn alles abgeschlossen ist, trenne die Karte vom Computer und schließesie wieder an, um sie zurückzusetzen (oder drücken Sie die Reset-Taste).
+Warte, bis der Fortschrittsbalken angezeigt wird. Wenn alles abgeschlossen ist, trenne die Karte vom Computer und schließe sie wieder an, um sie zurückzusetzen (oder drücke die Reset-Taste).
 
 [Quelle](https://buymeacoffee.com/ripplebiz/flashing-firmware-bin-esp32)
