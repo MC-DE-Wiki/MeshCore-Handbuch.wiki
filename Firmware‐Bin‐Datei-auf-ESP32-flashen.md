@@ -1,4 +1,4 @@
-# Firmware-Bin-Datei auf ESP32 flashen
+## Firmware-Bin-Datei auf ESP32 flashen
 
 Die Installation der Firmware-Bin-Dateien auf den verschiedenen ESP32-Boards ist mittlerweile ganz einfach. Am einfachsten geht das mit dem browserbasierten Online-Flasher von Adafruit:
 
