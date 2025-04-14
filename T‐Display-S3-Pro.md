@@ -31,9 +31,9 @@ Der serielle Port ist mit einem Quiic-Stecker (in der Nähe des Netzschalters) g
 
 (Die Pin-Belegung auf der T-Display-Seite sollte lauten: TX, RX, 3,3 V, GND)
 
-### Kontakte erkennen
+### Kontakte entdecken
 
-Die restliche Benutzeroberfläche ist identisch mit der des T-Decks. Normalerweise öffnest du den Bildschirm „_Erkennen_“, um andere Geräte zu erkennen, und wählen dann im Knotendetailbildschirm das Menü „_Zur Startseite hinzufügen_“ aus. Sobald Kontakte auf deinem Startbildschirm angezeigt werden, kannst du einfach zu den verschiedenen Konversationsbildschirmen navigieren.
+Die restliche Benutzeroberfläche ist identisch mit der des T-Decks. Normalerweise öffnest du den Bildschirm „_Discover_“, um andere Geräte zu entdecken, und wählen dann im Knotendetailbildschirm das Menü „_Add to Home_“ aus. Sobald Kontakte auf deinem Startbildschirm angezeigt werden, kannst du einfach zu den verschiedenen Konversationsbildschirmen navigieren.
 
 ### Zusammenfassung
 
