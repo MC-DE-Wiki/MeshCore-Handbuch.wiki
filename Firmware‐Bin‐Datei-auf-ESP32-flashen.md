@@ -14,4 +14,7 @@ Die Hauptpartition „Anwendung“ befindet sich am Offset 0x10000. Gebe diesen 
 
 Warte, bis der Fortschrittsbalken angezeigt wird. Wenn alles abgeschlossen ist, trenne die Karte vom Computer und schließe sie wieder an, um sie zurückzusetzen (oder drücke die Reset-Taste).
 
+![20250415-1305](https://github.com/user-attachments/assets/46c90449-825a-46b4-8d9b-a8585ce52aae)
+
+
 [Quelle](https://buymeacoffee.com/ripplebiz/flashing-firmware-bin-esp32)
