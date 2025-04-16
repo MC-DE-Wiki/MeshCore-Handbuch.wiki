@@ -19,11 +19,11 @@ Du wirst zunächst aufgefordert, das erste Netzwerkprofil zu erstellen, wie bei 
 
 Navigiere vom Startbildschirm aus in das Netzwerkprofilmenü (wähle das oberste Element aus und navigiere dann nach rechts). Du solltest folgende Menüpunkte sehen:
 
-Als Erstes lege deinen Anzeigenamen fest. Navigiere in das Menü „_Identität_“, gebe einen Namen ein und drücke die Eingabetaste. Ein neuer öffentlicher Schlüssel wird automatisch für dieses Profil generiert.
+Als Erstes lege deinen Anzeigenamen fest. Navigiere in das Menü „_Identity_“, gebe einen Namen ein und drücke die Eingabetaste. Ein neuer öffentlicher Schlüssel wird automatisch für dieses Profil generiert.
 
-Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrekt einzustellen. Schalte es entweder mit dem Schalter aus oder drücke die Reset-Taste (auf der Unterseite). Nach dem Neustart sollte der Bildschirm „_Uhrsynchronisierung_“ angezeigt werden:
+Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrekt einzustellen. Schalte es entweder mit dem Schalter aus oder drücke die Reset-Taste (auf der Unterseite). Nach dem Neustart sollte der Bildschirm „_Clock Sync_“ angezeigt werden:
 
-**HINWEIS**: Das T-Display verfügt leider nicht über ein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die [Epochenzeit](https://www.epochconverter.com/) entweder manuell eingeben oder ein GPS-Modul anschließen.
+**HINWEIS**: Das T-Display verfügt leider über kein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die [Epochenzeit](https://www.epochconverter.com/) entweder manuell eingeben oder ein GPS-Modul anschließen.
 
 ### GPS anschließen
 
