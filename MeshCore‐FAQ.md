@@ -127,9 +127,9 @@ Advert bedeutet, sich im Netzwerk bekannt zu machen. Im Reticulum-Bereich bedeut
 * Zero Hop bedeutet, dass sie an alle Hörer gesendet wird.
 * Flooded bedeutet, dass sie gesendet und anschließend von allen Repeatern, die sie hören, wiederholt wird.
 
-MeshCore-Clients melden sich nur dann selbst an, wenn der Benutzer dies initiiert. Ein Repeater (und Raumserver?) meldet seine Anwesenheit alle 240 Minuten. Dieses Intervall kann mit folgendem Befehl konfiguriert werden:
+MeshCore-Clients melden sich beim Hochfahren, und wenn der Benutzer dies initiiert. Ein Repeater / Raumserver meldet seine Anwesenheit in der Grundeinstellung alle 60 / 180 Minuten. Dieses Intervall kann mit folgendem Befehl konfiguriert werden:
 
-`set advert.interval {minutes}`
+`set advert.interval {minutes}` oder einfacher und umfassender auf der [Repeater / Room server USB setup Webseite](https://config.meshcore.dev/) eingestellt werden.
 
 ### F: Gibt es ein Hop-Limit?
 
