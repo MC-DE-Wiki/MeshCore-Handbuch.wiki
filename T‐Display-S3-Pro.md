@@ -1,5 +1,7 @@
 ## T-Display S3 Pro MeshCore Anleitung
 
+![P1090398-01](https://github.com/user-attachments/assets/3b21c0d5-44ee-483f-8d8a-4c67ec0b7f6b)
+
 Mit der **ESP-NOW-Edition** der Firmware für das [T-Display S3 Pro](https://www.lilygo.cc/products/t-display-s3-pro?bg_ref=cq3pUU7cD3) lässt sich ein Standardgerät in einen **MeshCore-Pager** verwandeln, der nur das **WLAN-Funkmodul** nutzt, um ein Mesh zu bilden. 
 
 HINWEIS: Du kannst die Firmware auch mit einem MeshCore **ESP-NOW Bridge-Knoten** (demnächst verfügbar) verwenden, um die Reichweite auf ein größeres LoRa-Mesh zu erweitern.
@@ -19,9 +21,13 @@ Du wirst zunächst aufgefordert, das erste Netzwerkprofil zu erstellen, wie bei 
 
 Navigiere vom Startbildschirm aus in das Netzwerkprofilmenü (wähle das oberste Element aus und navigiere dann nach rechts). Du solltest folgende Menüpunkte sehen:
 
+![20250425_141016-01](https://github.com/user-attachments/assets/6e7d7146-d1ee-4a2f-8ee2-77add477586b)
+
 Als Erstes lege deinen Anzeigenamen fest. Navigiere in das Menü „_Identity_“, gebe einen Namen ein und drücke die Eingabetaste. Ein neuer öffentlicher Schlüssel wird automatisch für dieses Profil generiert.
 
 Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrekt einzustellen. Schalte es entweder mit dem Schalter aus oder drücke die Reset-Taste (auf der Unterseite). Nach dem Neustart sollte der Bildschirm „_Clock Sync_“ angezeigt werden:
+
+![20250425_140531-01](https://github.com/user-attachments/assets/0b08190c-8e36-4d13-b6b2-14866af2f8fb)
 
 **HINWEIS**: Das T-Display verfügt leider über kein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die [Epochenzeit](https://www.epochconverter.com/) entweder manuell eingeben oder ein GPS-Modul anschließen.
 
