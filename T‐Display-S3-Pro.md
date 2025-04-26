@@ -15,7 +15,9 @@ Als Erstes musst du die Firmware flashen. Lade die Firmware [hier](https://buyme
 
 ### Ersteinrichtung
 
-Du solltest den Ripple-Startbildschirm und anschließend einige Hilfebildschirme sehen, die die 4-Wege-Tipp-Navigation für die Benutzeroberfläche erläutern. (Tippe in die vier verschiedenen Quadranten des Bildschirms, um vorwärts, rückwärts, aufwärts und abwärts zu navigieren.) Tippe auf den orangefarbenen Kreis auf dem Display, um die Eingabetaste zu drücken.
+Du solltest den Ripple-Startbildschirm und anschließend einige Hilfebildschirme sehen, die die 4-Wege-Tipp-Navigation für die Benutzeroberfläche erläutern. (Tippe in die vier verschiedenen Quadranten des Bildschirms, um vorwärts, rückwärts, aufwärts und abwärts zu navigieren.) Tippe auf den orangefarbenen Kreis auf dem Display, um die Eingabetaste zu drücken:
+
+![20250426-1325](https://github.com/user-attachments/assets/f5f57534-6461-4d34-9bd9-97b7383c46aa)
 
 Du wirst zunächst aufgefordert, das erste Netzwerkprofil zu erstellen, wie bei der T-Deck-Firmware. Diese spezielle ESP-NOW-Version unterstützt nur MeshCore über ESP-NOW. Du musst also nur einen Namen für das Profil eingeben (standardmäßig „ESPNOW“).
 
