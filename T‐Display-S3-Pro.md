@@ -31,7 +31,7 @@ Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrek
 
 ![20250425_140531-01](https://github.com/user-attachments/assets/0b08190c-8e36-4d13-b6b2-14866af2f8fb)
 
-**HINWEIS**: Das T-Display verfügt leider über kein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die [Epochenzeit](https://www.epochconverter.com/) entweder manuell eingeben oder ein GPS-Modul anschließen.
+**HINWEIS**: Das T-Display verfügt leider über kein integriertes RTC-Uhrmodul, daher wird die Uhr beim Neustart zurückgesetzt. Du musst die Unixzeit ([Epoch Time Converter](https://www.epochconverter.com/)) entweder manuell eingeben oder ein GPS-Modul anschließen.
 
 ### GPS anschließen
 
