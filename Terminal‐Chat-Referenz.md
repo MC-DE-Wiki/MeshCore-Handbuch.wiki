@@ -1,4 +1,4 @@
-Nachfolgend sind die Befehle aufgeführt, die du in die Terminal-Chat-Clients eingeben kannst:
+Nachfolgend sind die Befehle aufgeführt, die du in den Terminal-Chat-Clients eingeben kannst:
 
 
 ```
