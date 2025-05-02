@@ -43,7 +43,7 @@ Der serielle Port ist mit einem Quiic-Stecker (in der Nähe des Netzschalters) g
 
 ### Kontakte entdecken
 
-Die restliche Benutzeroberfläche ist identisch mit der des T-Decks. Normalerweise öffnest du den Bildschirm „_Discover_“, um andere Geräte zu entdecken, und wählen dann im Knotendetailbildschirm das Menü „_Add to Home_“ aus. Sobald Kontakte auf deinem Startbildschirm angezeigt werden, kannst du einfach zu den verschiedenen Konversationsbildschirmen navigieren.
+Die restliche Benutzeroberfläche ist identisch mit der des T-Decks. Normalerweise öffnest du den Bildschirm „_Discover_“, um andere Geräte zu entdecken, und wählst dann im Knotendetailbildschirm das Menü „_Add to Home_“ aus. Sobald Kontakte auf deinem Startbildschirm angezeigt werden, kannst du einfach zu den verschiedenen Konversationsbildschirmen navigieren.
 
 ### Zusammenfassung
 
