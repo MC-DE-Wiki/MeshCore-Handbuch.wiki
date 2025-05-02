@@ -37,6 +37,8 @@ Es empfiehlt sich, das Gerät an dieser Stelle neu zu starten und die Uhr korrek
 
 Der serielle Port ist mit einem Quiic-Stecker (in der Nähe des Netzschalters) gut sichtbar:
 
+![20250502_123503-01](https://github.com/user-attachments/assets/d617acf7-19b2-4fe9-b6f9-11906a9ccf53)
+
 (Die Pin-Belegung auf der T-Display-Seite sollte lauten: TX, RX, 3,3 V, GND)
 
 ### Kontakte entdecken
