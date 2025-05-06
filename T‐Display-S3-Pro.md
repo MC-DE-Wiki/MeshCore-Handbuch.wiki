@@ -49,6 +49,6 @@ Die restliche Benutzeroberfläche ist identisch mit der des T-Decks. Normalerwei
 
 Bedauerlicherweise scheint das T-Display keine Möglichkeit zu bieten, über eingehende Nachrichten zu informieren (es gibt weder einen Ton noch blinkende LEDs). Der Bildschirm sollte jedoch eine Nachrichtenvorschau anzeigen.
 
-Es handelt sich also nicht um ein perfektes Gerät, aber es könnte im Haus oder auf dem Grundstück sehr nützlich sein, insbesondere in Kombination mit einem ESP-NOW <-> LoRa Bridge-Knoten (demnächst verfügbar).
+Es handelt sich also nicht um ein perfektes Gerät, aber es könnte im Haus oder auf dem Grundstück sehr nützlich sein, insbesondere in Kombination mit einem [ESP-NOW <-> LoRa Bridge-Knoten](https://github.com/MC-DE-Wiki/MeshCore-Handbuch/wiki/ESP%E2%80%90NOW-%C3%9Cbersicht) (demnächst verfügbar).
 
 [Quelle](https://buymeacoffee.com/ripplebiz/t-display-s3-pro-meshcore-guide)
