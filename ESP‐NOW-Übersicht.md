@@ -1,6 +1,6 @@
-Der ESP-NOW-Code befindet sich nun im [GitHub-Repo](https://github.com/ripplebiz/MeshCore), zusammen mit Build-Zielen für die vier wichtigsten Firmware-Typen: Repeater, USB-Seriell-Companion, Raumserver und Terminal-Chat. Dies ist im Wesentlichen noch nur für Entwickler gedacht. Es gibt lediglich die vier Generic_ESPNOW_*-Ziele, die du für das gewünschte Board anpassen musst.
+Der ESP-NOW-Code befindet sich nun im [GitHub-Repo](https://github.com/ripplebiz/MeshCore), zusammen mit Build-Zielen für die vier wichtigsten Firmware-Typen: Repeater, USB-Seriell-Companion, Raumserver und Terminal-Chat. Dies ist im Wesentlichen noch nur für Entwickler gedacht. Es gibt lediglich diese vier Generic_ESPNOW_*-Ziele, die du für das gewünschte Board anpassen musst.
 
-Damit kannst du ein Mesh erstellen, das genau wie mit LoRa-Geräten funktioniert, jedoch über die WLAN-/ESP-NOW-Funkgeräte. Die Reichweite zwischen den Knoten beträgt maximal etwa 500 Meter, in typischen Anwendungsfällen eher 100 Meter. Im Grunde ist es jedoch identisch: Repeater, Advert, Nachrichten, Räume usw. Die Latenz ist jedoch gering, sodass du beispielsweise problemlos Dutzende von Repeatern nutzen kannst.
+Damit kannst du ein Mesh erstellen, das genau wie mit LoRa-Geräten funktioniert, jedoch über die WLAN-/ESP-NOW-Funkgeräte (zum Beispiel einem Heltec V3). Die Reichweite zwischen den Knoten beträgt maximal etwa 500 Meter, in typischen Anwendungsfällen eher 100 Meter. Im Grunde ist es jedoch identisch: Repeater, Advert, Nachrichten, Räume usw. Die Latenz ist jedoch gering, sodass du beispielsweise problemlos Dutzende von Repeatern nutzen kannst.
 
 ![024750_1743994068106_espnowonlymesh jpg](https://github.com/user-attachments/assets/39428a3b-14b1-4bae-9bd3-072895909625)
 
@@ -17,7 +17,7 @@ Bezüglich Hops und Pfaden trägt der Bridge-Knoten nichts zu den Pfaddaten bei.
 
 ### Bridging zweier LoRa-Netze
 
-Du kannst zwei Bridge-Geräte verwenden, um zwei LoRa-Netze zu verbinden, die sich beispielsweise auf zwei verschiedenen SFs befinden:
+Du kannst zwei Bridge-Geräte verwenden, um zwei LoRa-Netze zu verbinden, die beispielsweise zwei verschiedene Spreizfaktoren nutzen:
 
 ![025617_1743994575917_bridgedespnowloramesh jpg](https://github.com/user-attachments/assets/3f96eb50-a829-49e2-95d9-f92bd62e5ece)
 
