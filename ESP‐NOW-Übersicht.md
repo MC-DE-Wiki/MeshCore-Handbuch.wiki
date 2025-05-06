@@ -46,3 +46,5 @@ Der 2,8-Zoll-Touchpager, wurde überarbeitet (und vereinfacht), sodass er nun mi
 ![032932_1743996571104_Screen_Shot_20250407_at_1 25 47_pm](https://github.com/user-attachments/assets/bf59990e-c151-4011-a0d8-3ef44106a010)
 
 Solange sich also ein Bridge-Knoten in der Nähe befindet, können diese beiden Geräte (links) problemlos mit dem Rest des Meshes interagieren. Die „ESP-NOW only“-Firmwares für T-Display Pro und Waveshare werden in Kürze veröffentlicht.
+
+[Quelle](https://buymeacoffee.com/ripplebiz/esp-now-overview)
