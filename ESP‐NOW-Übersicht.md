@@ -19,7 +19,7 @@ Bezüglich Hops und Pfaden trägt der Bridge-Knoten nichts zu den Pfaddaten bei.
 
 Du kannst zwei Bridge-Geräte verwenden, um zwei LoRa-Netze zu verbinden, die beispielsweise zwei verschiedene Spreizfaktoren nutzen:
 
-![025617_1743994575917_bridgedespnowloramesh jpg](https://github.com/user-attachments/assets/3f96eb50-a829-49e2-95d9-f92bd62e5ece)
+![030429_1743995068111_bridgedsfmesh jpg](https://github.com/user-attachments/assets/7762ba6c-2964-44d9-84d2-04aab588f8df)
 
 Denke daran, dass die beiden in jeder SF-Region abgebildeten Repeater konzeptionell nur einen Hop voneinander entfernt sind, obwohl sie über die Brücken in der Mitte kommunizieren.
 
