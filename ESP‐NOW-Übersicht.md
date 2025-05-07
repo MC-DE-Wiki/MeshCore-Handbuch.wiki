@@ -8,7 +8,7 @@ Damit kannst du ein Mesh erstellen, das genau wie mit LoRa-Geräten funktioniert
 
 ### Bridge
 
-In Kürze erscheint eine neue Firmware, die eine einfache ESP-NOW <-> LoRa-Bridge darstellt. Dies eröffnet vielfältige Möglichkeiten. HINWEIS: Dieses Bridge-Gerät ist technisch gesehen kein Knoten, da es keine ID hat.
+Es gibt bereits eine [Bridge-Firmware](https://buymeacoffee.com/ripplebiz/e/405835), die eine einfache ESP-NOW <-> LoRa-Bridge darstellt. Dies eröffnet vielfältige Möglichkeiten. HINWEIS: Dieses Bridge-Gerät ist technisch gesehen kein Knoten, da es keine ID hat.
 
 ![025617_1743994575917_bridgedespnowloramesh jpg](https://github.com/user-attachments/assets/811c6a95-71bd-4618-b167-b5f464cb734b)
 
