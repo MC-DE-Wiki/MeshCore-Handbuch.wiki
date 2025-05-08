@@ -10,8 +10,8 @@ HINWEIS: Du kannst die Firmware auch mit einem MeshCore **ESP-NOW Bridge-Knoten*
 
 Als Erstes musst du die Firmware flashen. Lade die Firmware [hier](https://buymeacoffee.com/ripplebiz/e/397095) herunter und folge anschließend [dieser Anleitung](https://github.com/MC-DE-Wiki/MeshCore-Handbuch/wiki/Firmware%E2%80%90Bin%E2%80%90Datei-auf-ESP32-flashen) zum Flashen auf das Gerät. (Du kannst jede beliebige ESP32-Flashing-Methode verwenden, dies ist jedoch eine der einfacheren Möglichkeiten.) Es gibt zwei Firmware-Bin-Dateien:
 
-- Flashe bei neuen Geräten die -merged.bin auf den Offset 0. -ODER-
-- Um von der vorherigen Version zu aktualisieren (derzeit nicht möglich), flashe die andere .bin auf den Offset (hex) 10000.
+- Flashe bei neuen Geräten die `-merged.bin` auf den Offset 0. -ODER-
+- Um von der vorherigen Version zu aktualisieren, flashe die einfache `.bin` auf den Offset (hex) 10000.
 
 ### Ersteinrichtung
 
