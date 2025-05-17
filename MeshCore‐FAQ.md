@@ -1,5 +1,5 @@
 # MeshCore-FAQ
-Eine Liste häufig gestellter Fragen und Antworten zu MeshCore
+Eine Liste häufig gestellter Fragen und Antworten zu MeshCore. Quellen: [1](https://github.com/ripplebiz/MeshCore/blob/main/docs/faq.md)  [2](https://github.com/LitBomb/MeshCore-FAQ)
 
 ## F: Was ist MeshCore?
 
@@ -539,4 +539,3 @@ erscheint oben rechts in der App
 9. Nach Abschluss des Aktualisierungsvorgangs wird die Verbindung des Geräts zur nRF-App getrennt und das LoRa-Gerät aktualisiert.
 
 ---
-[Quelle 1](https://github.com/ripplebiz/MeshCore/blob/main/docs/faq.md)  [Quelle 2](https://github.com/LitBomb/MeshCore-FAQ)
