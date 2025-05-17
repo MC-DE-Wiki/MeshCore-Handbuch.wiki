@@ -1,13 +1,6 @@
 # MeshCore-FAQ
 Eine Liste häufig gestellter Fragen und Antworten zu MeshCore
 
-Die aktuelle Version dieser MeshCore-FAQ findest du unter https://github.com/ripplebiz/MeshCore/blob/main/docs/faq.md.
-
-Diese MeshCore-FAQ ist auch unter https://github.com/LitBomb/MeshCore-FAQ abrufbar und kann aktualisiert werden, falls Pull Requests für Scotts MeshCore-Repo noch nicht genehmigt wurden.
-
-Autor: https://github.com/LitBomb
----
-
 ## F: Was ist MeshCore?
 
 **A:** MeshCore ist kostenlos und Open Source.
@@ -546,4 +539,4 @@ erscheint oben rechts in der App
 9. Nach Abschluss des Aktualisierungsvorgangs wird die Verbindung des Geräts zur nRF-App getrennt und das LoRa-Gerät aktualisiert.
 
 ---
-[Quelle](https://github.com/ripplebiz/MeshCore/blob/main/docs/faq.md)
+[Quelle 1](https://github.com/ripplebiz/MeshCore/blob/main/docs/faq.md)  [Quelle 2](https://github.com/LitBomb/MeshCore-FAQ)
