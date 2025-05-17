@@ -546,3 +546,4 @@ erscheint oben rechts in der App
 9. Nach Abschluss des Aktualisierungsvorgangs wird die Verbindung des Geräts zur nRF-App getrennt und das LoRa-Gerät aktualisiert.
 
 ---
+[Quelle](https://github.com/ripplebiz/MeshCore/blob/main/docs/faq.md)
