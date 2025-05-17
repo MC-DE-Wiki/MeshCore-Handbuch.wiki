@@ -137,6 +137,9 @@ MeshCore-Clients melden sich beim Hochfahren, und wenn der Benutzer dies initiie
 ### F: Wie konfiguriert man einen Repeater oder einen Raumserver?
 **A:** Einer dieser Server kann mit einer der folgenden Optionen verwaltet werden:
 - Nachdem die Firmware eines Repeaters oder Raumservers auf ein LoRa-Gerät übertragen wurde, rufe <https://config.meshcore.dev> mit Chrome auf und verbinde dich über die Weboberfläche per USB-Seriell mit dem LoRa-Gerät. Dort kannst du den Namen des Servers, seine Frequenz und weitere zugehörige Einstellungen, Standort, Passwörter usw. festlegen.
+
+![429324639-bec28ff3-a7d6-4a1e-8602-cb6b290dd150](https://github.com/user-attachments/assets/8564adcf-c01c-4a53-bee2-03a2451da9b2)
+
 - Wenn MeshCore zum ersten Mal auf ein LoRa-Gerät geflasht wird, muss die Frequenz des Servergeräts eingestellt werden, damit es die in deinem Land oder deiner Region zulässige Frequenz nutzt.
 - MeshCore-Smart-Device-Clients können Server fernverwalten.
 - Ein T-Deck mit freigeschalteter/registrierter MeshCore-Firmware. Die Fernverwaltung des Servers wird durch die Registrierung deines T-Decks bei Ripple Radios ermöglicht. Dies ist eine Möglichkeit, die MeshCore-Entwicklung zu unterstützen. Du kannst dein T-Deck hier registrieren:
@@ -471,7 +474,7 @@ Du kannst die Epoch-Zeit unter <https://www.epochconverter.com/> abrufen und dam
 
 ---
 ## Weitere Fragen:
-### F: Wie aktualisiere ich die Firmware von Repeater und Room-Server drahtlos?
+### F: Wie aktualisiere ich die Firmware von Repeater und Room-Server OTA (drahtlos)?
 
 **A:** ONur nRF-basierte RAK4631- und Heltec T114-OTA-Firmware-Updates werden mit der nRF-Smartphone-App verifiziert. Lilygo T-Echo funktioniert derzeit nicht.
 Du kannst die Firmware der Repeater und Room-Server über eine Bluetooth-Verbindung zwischen deinem Smartphone und deinem LoRa-Radio mithilfe der nRF-App aktualisieren.
