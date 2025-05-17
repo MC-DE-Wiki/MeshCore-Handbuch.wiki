@@ -119,6 +119,8 @@ Die restlichen Funkeinstellungen sind für alle Frequenzen gleich:
 – Kodierungsrate (CR): 5
 – Bandbreite (BW): 250,00
 
+(Ursprünglich startete MeshCore mit SF 10. Seit Ende April 2025 empfiehlt die Community auch SF 11 als praktikable Option für Übertragungen mit größerer Reichweite, aber etwas langsameren Frequenzen. Aktuell gibt es MeshCore-Netze mit SF 10 und SF 11. Die Voreinstellungen der Smartphone-App empfehlen nun SF 10 für Australien und SF 11 für alle anderen Regionen und Länder. In der EU und Großbritannien gibt es Voreinstellungen für SF 10 und SF 11. Zukünftig könnte es Brückenknoten geben, die SF 10- und SF 11-Verkehr (oder sogar auf unterschiedlichen Frequenzen) überbrücken können.)
+
 ### F: Was ist ein „Advert“ in MeshCore?
 
 **A:**
