@@ -99,7 +99,6 @@ In Großbritannien und der EU ist die Nutzung der 250-kHz-Bandbreite auf 867,5 M
 Empfehlung der Entwickler für Netze bis zu 40 Teilnehmern: 
 Frequenz: `869,525 MHz, Bandbreite 250 kHz, Spreizfaktor 11, Coding Rate 5`. Bei Netzen über 40 Teilnehmer kann der Spreizfaktor dann bei allen (!) Teilnehmern auf 10 heruntergesetzt werden.
 
-
 [Quelle](https://discord.com/channels/826570251612323860/1330643963501351004/1356540643853209641)
  
 – Australien und Neuseeland nutzen **915,8 MHz**
@@ -138,7 +137,7 @@ MeshCore-Clients melden sich beim Hochfahren, und wenn der Benutzer dies initiie
 **A:** Einer dieser Server kann mit einer der folgenden Optionen verwaltet werden:
 - Nachdem die Firmware eines Repeaters oder Raumservers auf ein LoRa-Gerät übertragen wurde, rufe <https://config.meshcore.dev> mit Chrome auf und verbinde dich über die Weboberfläche per USB-Seriell mit dem LoRa-Gerät. Dort kannst du den Namen des Servers, seine Frequenz und weitere zugehörige Einstellungen, Standort, Passwörter usw. festlegen.
 
-![429324639-bec28ff3-a7d6-4a1e-8602-cb6b290dd150](https://github.com/user-attachments/assets/8564adcf-c01c-4a53-bee2-03a2451da9b2)
+![20250517-1920](https://github.com/user-attachments/assets/4c888b61-4f60-49f3-bef8-81592cd660c3)
 
 - Wenn MeshCore zum ersten Mal auf ein LoRa-Gerät geflasht wird, muss die Frequenz des Servergeräts eingestellt werden, damit es die in deinem Land oder deiner Region zulässige Frequenz nutzt.
 - MeshCore-Smart-Device-Clients können Server fernverwalten.
