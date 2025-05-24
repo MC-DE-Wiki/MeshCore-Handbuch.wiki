@@ -475,7 +475,7 @@ Du kannst die Epoch-Zeit unter <https://www.epochconverter.com/> abrufen und dam
 ## Weitere Fragen:
 ### F: Wie aktualisiere ich die Firmware von Repeater und Room-Server OTA (drahtlos)?
 
-**A:** ONur nRF-basierte RAK4631- und Heltec T114-OTA-Firmware-Updates werden mit der nRF-Smartphone-App verifiziert. Lilygo T-Echo funktioniert derzeit nicht.
+**A:** Nur nRF-basierte RAK4631- und Heltec T114-OTA-Firmware-Updates werden mit der nRF-Smartphone-App verifiziert. Lilygo T-Echo funktioniert derzeit nicht.
 Du kannst die Firmware der Repeater und Room-Server über eine Bluetooth-Verbindung zwischen deinem Smartphone und deinem LoRa-Radio mithilfe der nRF-App aktualisieren.
 
 1. Lade die ZIP-Datei für den jeweiligen Knoten vom Web-Flasher auf dein Smartphone herunter.
