@@ -1,3 +1,12 @@
+Wenn Du Heltecs oder andere Boards in der Schublade liegen hast und kein T-Deck besitzt, ist es kostenlos, ein eigenes kleines Mesh einzurichten. Flashe einfach zwei „Terminal Chat“-Knoten, und schon kannst du über eine Kommandozeile chatten. Flashe einen Repeater-Knoten, stecke ihn in eine Tupperware-Dose und werfe ihn in einen Baum – und voilà: enorme Reichweite! 
+
+Der Terminal Chat wurde bereits mit diesem Setup getestet:
+
+![20250525-0900](https://github.com/user-attachments/assets/bc1697b2-0b62-49d2-bf3d-91142de49680)
+
+
+#### Terminal‐Chat Referenz
+
 Nachfolgend sind die Befehle aufgeführt, die du in den Terminal-Chat-Clients eingeben kannst:
 
 
