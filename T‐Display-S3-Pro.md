@@ -1,8 +1,8 @@
 ## T-Display S3 Pro MeshCore Anleitung
 
-![P1090398-01](https://github.com/user-attachments/assets/3b21c0d5-44ee-483f-8d8a-4c67ec0b7f6b)
-
 Mit der **ESP-NOW-Edition** der Firmware für das [T-Display S3 Pro](https://www.lilygo.cc/products/t-display-s3-pro?bg_ref=cq3pUU7cD3) lässt sich ein Standardgerät in einen **MeshCore-Pager** verwandeln, der nur das **WLAN-Funkmodul** nutzt, um ein Mesh zu bilden. 
+
+![P1090398-01](https://github.com/user-attachments/assets/3b21c0d5-44ee-483f-8d8a-4c67ec0b7f6b)
 
 HINWEIS: Du kannst die Firmware auch mit einem zusätzlichen MeshCore [ESP-NOW Bridge-Knoten](https://github.com/MC-DE-Wiki/MeshCore-Handbuch/wiki/ESP%E2%80%90NOW-%C3%9Cbersicht#bridge) verwenden, um die Reichweite auf ein größeres LoRa-Mesh zu erweitern.
 
