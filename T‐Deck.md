@@ -31,7 +31,7 @@ Viele Nutzer haben sich darüber geärgert, dass das Drücken des Trackballs kei
 
 Sowohl Räume als auch Repeater verfügen über einen Status „Angemeldet/Verbunden“, der auf dem Startbildschirm durch grüne Punkte angezeigt wird: (Zuvor hatten nur Räume den Status „Verbunden“).
 
-![053111_1747978269365_homeconnected jpg](https://github.com/user-attachments/assets/9221fe4e-c628-4f5d-b21b-7411631fe218)
+![20250531-0900](https://github.com/user-attachments/assets/e52c36d6-fb06-4037-be8b-82f34589c85d)
 
 Du kannst den Pfad zum Raum oder Repeater unabhängig voneinander über das neue Menü „Pfad…“ festlegen.
 
