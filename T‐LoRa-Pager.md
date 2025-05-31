@@ -39,7 +39,7 @@ Zuerst wirst du aufgefordert, die Details deines Mesh-Netzwerks einzugeben, wie 
 ![050336_1748667814197_tpagerhomescr jpg](https://github.com/user-attachments/assets/3c6129e2-fb6d-4306-8009-b92f08f7e393)
 
 
-Der Startbildschirm ähnelt den anderen Ultra-Firmwares (z. B. dem T-Deck). Es gibt nur ein paar Tastenkombinationen zu beachten:
+Der Startbildschirm ähnelt den anderen Ultra-Firmwares (z. B. dem [T-Deck](https://github.com/MC-DE-Wiki/MeshCore-Handbuch/wiki/T%E2%80%90Deck)). Es gibt nur ein paar Tastenkombinationen zu beachten:
 
 * **Leertaste**: Wechselt zwischen Karten- und Listenansicht
 * **P**: GPS-Tracking ein/aus
