@@ -51,3 +51,4 @@ TIPP: Speicher eine MP3-Datei mit der Endung „Null“, um den Sound zu unterdr
 
 Einige deiner Einstellungen werden jetzt gespeichert, sodass sie nach einem Neustart oder Aus- und Einschalten wieder dort sind, wo du sie verlassen hast. Dies sind jetzt: Sound, Gesprächszeitstempel, GPS-Standortberechtigung.
 
+[Quelle](https://buymeacoffee.com/ripplebiz/t-deck-firmware-v7-0)
