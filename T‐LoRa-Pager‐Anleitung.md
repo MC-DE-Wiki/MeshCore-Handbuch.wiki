@@ -52,3 +52,5 @@ Um einen Screenshot zu erstellen, halte einfach die Tasten **ALT + CAP** gedrüc
 ### Zukünftige Funktionen
 
 Es wird sicherlich noch einige Optimierungen und Verbesserungen geben, kommen werden, aber was derzeit am meisten fehlt, ist die Tonunterstützung. Daher gibt es noch leider keine schönen Alarmtöne. Die werden aber noch kommen. Der T-Pager verfügt über eine ordentliche Audiounterstützung (und sogar einen externen Kopfhöreranschluss!), also ist er leistungsfähig.
+
+[Quelle](https://buymeacoffee.com/ripplebiz/t-lora-pager-guide)
