@@ -13,7 +13,7 @@ Die Firmware-Version 7.0 für das T-Deck kann wie gewohnt mit dem [Web-Flasher](
 
 ### Benannte Pfade
 
-![20250520](https://github.com/user-attachments/assets/ec49e91d-b3a1-41af-8e61-96916179e6f7)
+![20250531-1418](https://github.com/user-attachments/assets/8a4ffbdc-3e1f-4cc5-a731-36d1568d4e65)
 
 In den verschiedenen Konversationsbildschirmen und der Repeater- oder Raumserver-Benutzeroberfläche ist das Menü „**Reset Path**“ verschwunden und durch „**Path…**“ ersetzt worden. Daraufhin öffnet sich der obige Dialog. Der aktuelle Pfad wird als kommagetrennte Hashes angezeigt. Du können diese bearbeiten, wenn du die Hashes der gewünschten Repeater kennst. Drücke anschließend die Eingabetaste, um den Pfad auf diesen Kontakt anzuwenden.
 
