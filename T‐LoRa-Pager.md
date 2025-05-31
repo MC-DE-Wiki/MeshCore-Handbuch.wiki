@@ -32,7 +32,7 @@ Drücke die mittlere Taste (Bildschirm ein/aus) 2 Sekunden lang, um das Gerät a
 
 ### Netzwerkprofil einrichten
 
-Zuerst wirst du aufgefordert, die Details Ihres Mesh-Netzwerks einzugeben, wie Frequenz, Spreizfaktor und einen Namen für das Profil.
+Zuerst wirst du aufgefordert, die Details deines Mesh-Netzwerks einzugeben, wie Frequenz, Spreizfaktor und einen Namen für das Profil.
 
 ### Startbildschirm
 
